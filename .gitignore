@@ -1,0 +1,8 @@
+# Arquivos temporários e de sistema
+*.log
+*.tmp
+.DS_Store
+
+# Ambientes virtuais Python, se usados nos scripts
+.venv/
+__pycache__/
